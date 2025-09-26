@@ -1,0 +1,44 @@
+
+PRODUCTS
+[
+  {
+    "name": "FlexFit Performance Leggings",
+    "description": "High-waisted, moisture-wicking leggings designed for maximum comfort and flexibility during workouts. Features breathable mesh panels and four-way stretch fabric for all-day wear."
+  },
+  {
+    "name": "AeroLite Running Shorts",
+    "description": "Lightweight and breathable running shorts with quick-dry technology and built-in liner for support. Reflective accents improve visibility during early morning or evening runs."
+  },
+  {
+    "name": "PowerCore Compression Shirt",
+    "description": "Tight-fitting compression shirt that supports muscles and improves blood circulation. Made with anti-odor fabric to keep you fresh during intense training sessions."
+  },
+  {
+    "name": "GripPro Workout Gloves",
+    "description": "Durable gloves with padded palms and adjustable wrist straps for enhanced grip and protection during weightlifting and cross-training exercises."
+  },
+  {
+    "name": "PulseBeat Wireless Earbuds",
+    "description": "Sweat-resistant true wireless earbuds with crystal-clear sound and secure fit, perfect for high-intensity workouts. Includes a compact charging case for on-the-go power."
+  },
+  {
+    "name": "CoreBalance Yoga Mat",
+    "description": "Eco-friendly, non-slip yoga mat with extra cushioning for joint support. Lightweight and easy to roll up, ideal for yoga, pilates, or stretching routines."
+  },
+  {
+    "name": "Titan Adjustable Dumbbells (Set of 2)",
+    "description": "Space-saving adjustable dumbbells with easy-to-use weight selection dial. Perfect for strength training at home without the clutter of multiple weights."
+  },
+  {
+    "name": "HydraFlow Water Bottle (1L)",
+    "description": "BPA-free, insulated water bottle that keeps drinks cold for 24 hours or hot for 12 hours. Features a leak-proof lid and convenient carry handle."
+  },
+  {
+    "name": "Endurance Resistance Bands Set",
+    "description": "Set of five resistance bands with varying tension levels for strength training, stretching, and rehabilitation exercises. Comes with a carrying pouch."
+  },
+  {
+    "name": "Velocity Sports Headband",
+    "description": "Moisture-wicking, breathable headband designed to keep sweat away from your eyes. Stretchy and comfortable fit for all-day wear during workouts or sports."
+  }
+]

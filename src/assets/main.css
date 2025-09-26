@@ -1,0 +1,221 @@
+/* =============================
+   Global Styles - Activewear E-Commerce
+   ============================= */
+
+/* ---- Root Colors ---- */
+:root {
+  --primary-gradient: linear-gradient(
+    to right top,
+    #f2fffa,
+    #b6d2cf,
+    #7ca5ac,
+    #48788d,
+    #1d4d6e,
+    #15496c,
+    #0b456b,
+    #004169,
+    #136485,
+    #35889f,
+    #5dacb5,
+    #8ad1cb
+  );
+
+  --primary: #38b6b2;   /* Aqua Teal */
+  --primary-hover: #2a8f8b;
+  --accent: #5dd4d0;   /* Bright aqua for hover */
+  --light-text: #f9f9f9;
+  --dark-text: #1d1d1d;
+  --muted-text: rgba(255, 255, 255, 0.7);
+}
+
+/* ---- Body ---- */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: var(--primary-gradient);
+  color: var(--light-text);
+  min-height: 100vh;
+}
+
+/* ---- Typography ---- */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: var(--light-text);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+p, small, span, li {
+  color: var(--muted-text);
+}
+
+/* ---- Navbar (Glass Effect) ---- */
+.navbar {
+  background: rgba(0, 0, 0, 0.4) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.navbar .navbar-brand {
+  font-weight: 700;
+  color: var(--light-text) !important;
+}
+
+.navbar .nav-link {
+  color: var(--light-text) !important;
+  font-weight: 500;
+  transition: color 0.3s ease-in-out;
+}
+
+.navbar .nav-link:hover {
+  color: var(--accent) !important;
+}
+
+/* ---- Buttons ---- */
+.btn-primary {
+  background-color: var(--primary) !important;
+  border: none;
+  font-weight: 600;
+  color: #fff !important;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover) !important;
+  transform: translateY(-2px);
+}
+
+.btn-success {
+  background-color: rgba(40, 167, 69, 0.9) !important;
+  border: none;
+}
+
+.btn-danger {
+  background-color: rgba(220, 53, 69, 0.9) !important;
+  border: none;
+}
+
+.btn-warning {
+  background-color: rgba(255, 193, 7, 0.9) !important;
+  border: none;
+  color: #212529 !important;
+}
+
+/* ---- Hero Section ---- */
+.hero {
+  position: relative;
+  background: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80')
+    center/cover no-repeat;
+  padding: 120px 20px;
+  text-align: center;
+  color: var(--light-text);
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 0;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  color: var(--muted-text);
+}
+
+/* ---- CTA Section ---- */
+.cta-section {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  color: var(--light-text);
+  padding: 80px 20px;
+  margin: 5rem 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+/* ---- Cards (Glass Effect) ---- */
+.card {
+  background: rgba(255, 255, 255, 0.08) !important;
+  backdrop-filter: blur(12px);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  color: var(--light-text);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card-title, .card-text {
+  color: var(--light-text) !important;
+}
+
+/* ---- Tables ---- */
+.table {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--light-text);
+}
+
+.table thead {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.table td, .table th {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* ---- Alerts ---- */
+.alert-info {
+  background: rgba(91, 192, 222, 0.2);
+  border: 1px solid rgba(91, 192, 222, 0.4);
+  color: var(--light-text);
+}
+
+.alert-danger {
+  background: rgba(220, 53, 69, 0.2);
+  border: 1px solid rgba(220, 53, 69, 0.4);
+  color: var(--light-text);
+}
+
+/* ---- Forms ---- */
+.form-control {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: var(--light-text);
+}
+
+.form-control:focus {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(93, 212, 208, 0.25);
+  color: var(--light-text);
+}
+
+/* ---- Utilities ---- */
+.text-muted {
+  color: var(--muted-text) !important;
+}
+
+.section-title {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: var(--light-text);
+}
