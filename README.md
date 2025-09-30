@@ -4,7 +4,7 @@
 E-commerce App: ACTIVGEARS
 
 ## Team Members  
-- Student-1: Jim Argie Camacho  
+- Student-1: Arjuna Das Espinosa 
 - Student-2: Arjuna Das Espinosa
 
 ## User Credentials  
