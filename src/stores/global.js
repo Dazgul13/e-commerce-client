@@ -28,11 +28,11 @@ export const useGlobalStore = defineStore('global', () => {
       });
 
       user.token = token;
-      user.email = data.email;
-      user.isAdmin = data.user.isAdmin; // ✅ needed for AdminDashboard guard
-      user.firstName = data.firstName;
-      user.lastName = data.lastName;
-      user.mobileNo = data.mobileNo;
+      user.email = data.user.email;
+      user.isAdmin = data.user.isAdmin;
+      user.firstName = data.user.firstName;
+      user.lastName = data.user.lastName;
+      user.mobileNo = data.user.mobileNo;
     } catch (err) {
       console.error('❌ Failed to fetch user details:', err.response?.data || err.message);
       logout();
