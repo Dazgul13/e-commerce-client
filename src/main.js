@@ -128,9 +128,8 @@ router.beforeEach(async (to, from, next) => {
     try {
       await store.getUserDetails(store.user.token);
     } catch (err) {
+      // getUserDetails handles logout internally for 401/403 only
       console.error("❌ Failed to fetch user details:", err.response?.data || err.message);
-      store.logout(); // clear invalid token
-      return next('/login');
     }
   }
   

@@ -23,7 +23,7 @@ export const useGlobalStore = defineStore('global', () => {
     try {
       const { data } = await api.get('/users/details', {
         headers: {
-          Authorization: `Bearer ${token}`, // ✅ ensure AWS backend receives token
+          Authorization: `Bearer ${token}`,
         },
       });
 
@@ -34,8 +34,13 @@ export const useGlobalStore = defineStore('global', () => {
       user.lastName = data.user.lastName;
       user.mobileNo = data.user.mobileNo;
     } catch (err) {
+      const status = err.response?.status;
       console.error('❌ Failed to fetch user details:', err.response?.data || err.message);
-      logout();
+      // Only log out on 401 (invalid/expired token). 
+      // Network errors or server errors should NOT clear the session.
+      if (status === 401 || status === 403) {
+        logout();
+      }
     }
   }
 
